@@ -110,13 +110,13 @@ public class Soal2 {
         // Membuat objek NilaiKuis dengan mengirimkan array nilai ke constructor
         NilaiKuis kuis = new NilaiKuis(dataNilai);
 
-        // Menampilkan judul daftar nilai kuis
+        // Menampilkan header daftar nilai kuis
         System.out.println("========== DAFTAR NILAI KUIS ==========");
 
         // Memanggil method untuk menampilkan seluruh nilai
         kuis.tampilkanNilai();
 
-        // Menampilkan judul hasil perhitungan
+        // Menampilkan header hasil perhitungan
         System.out.println("\n========== HASIL PERHITUNGAN ==========");
 
         // Menampilkan jumlah seluruh nilai kuis
